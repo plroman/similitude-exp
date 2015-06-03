@@ -1,0 +1,4 @@
+echo '.s' | sqlite3 fillMe.db
+echo '.headers ON\nSELECT * FROM end_stats;' | sqlite3 fillMe.db | column -t -s'|'
+echo 'SELECT * FROM exp_avgs WHERE nb_changes != 0;' | sqlite3 fillMe.db
+f=fillMe; echo '.headers ON\n.separator ,\nSELECT * FROM exp_avgs;' | sqlite3 $f.db > $f.csv
