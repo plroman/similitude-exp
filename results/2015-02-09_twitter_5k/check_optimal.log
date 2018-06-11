@@ -1,0 +1,12 @@
+---- Begin input file loading
+Num users read:	4569
+---- End of input file loading
+
+Number of nodes where BestAlgos matched perfectly across both runs:	1999	43.751%
+Number of nodes where BestAlgos matched partially across both runs:	1619	35.434%
+Average number of items per users for the ones not matching:	111
+
+
+real	0m1.100s
+user	0m2.075s
+sys	0m1.755s
