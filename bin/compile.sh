@@ -8,4 +8,4 @@ cd "${OLDPWD}"
 
 
 cd "${dir_simulator}"
-javac -extdirs lib/ {algorithms,calculations,io,main,util}/*.java
+javac -extdirs "${dir_project}"/lib/ $(find "${dir_project}"/simulator -name '*.java')

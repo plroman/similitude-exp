@@ -9,10 +9,10 @@ cd "${OLDPWD}"
 
 ##### Constants
 # which dataset to refine
-dataset_type="twitter"
-path_dataset_raw="${dir_datasets}/FoursquareTwitter/twitter_16k_raw.json"
-# dataset_type="movielens"
-# path_dataset_raw="${dir_datasets}/movielens/movielens_1k_raw.data"
+dataset_type="movielens"
+path_dataset_raw="${dir_datasets}/movielens_1k_users_raw.data"
+# dataset_type="twitter"
+# path_dataset_raw="${dir_datasets}/twitter_16k_raw.json"
 
 # dataset refinement
 simulation_id_refinement="dataset_refinement"

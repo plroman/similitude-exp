@@ -82,7 +82,7 @@ fi
 export CLASSPATH="${CLASSPATH}:${dir_simulator}"
 
 # Add the necessary libraries to the classpath
-for jar in "${dir_simulator}"/lib/*.jar; do
+for jar in "${dir_project}"/lib/*.jar; do
     echo "${CLASSPATH}" | grep -q "${jar}"
     [[ $? -ne 0 ]] && export CLASSPATH="${CLASSPATH}:${jar}"
 done
